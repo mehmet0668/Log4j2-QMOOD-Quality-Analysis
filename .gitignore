@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+logging-log4j2/
+snapshots/
+metrics/
+.DS_Store
