@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # QMOOD Tabanlı Yazılım Kalitesi Analizi — Apache Log4j2
 
 Apache Log4j2'nin **11 kararlı sürümü** (2.0 → 2.24.0), QMOOD (*Quality Model for
