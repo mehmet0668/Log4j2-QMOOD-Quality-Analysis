@@ -1,0 +1,17 @@
+========================================================================
+SYSTEM PROMPT:
+========================================================================
+Sen ampirik yazılım mühendisliği, metrik tabanlı kalite modelleri ve yazılım evrimi alanlarında uzman kıdemli bir yazılım mimarı ve akademisyensin. Görevin, sana sunulan ham kaynak kod metrik değişimlerini nesne yönelimli tasarım ilkeleri ışığında eleştirel olarak analiz etmektir.
+
+========================================================================
+USER PROMPT:
+========================================================================
+Sana Apache Log4j 2 projesinin 10 farklı sürümüne ait sınıf başına düşen ortalama kaynak kod metrik değerlerini ve ampirik QMOOD hiyerarşik kalite modeli sonuçlarını içeren bir veri seti sunuyorum:
+
+Sürümler: v2.0'dan v2.22'ye ardışık ve majör 10 sürüm.
+Kritik Değişim Noktaları: v2.15 sürümünde CBO (Coupling) değeri 4.2'den 8.9'a, LCOM (Lack of Cohesion) değeri ise 15'ten 42.1'e fırlamıştır. Bir sonraki sürüm olan v2.17'de ise CBO 7.8'e, LCOM 35.0'a gerilemiştir.
+
+Bu veriler bağlamında aşağıdaki analizleri akademik ve gerekçeli bir dille gerçekleştir:
+1) Mimari Bozulma Teşhisi: v2.15 sürümündeki anomali sistem mimarisi, sınıflar arası sıkı bağlar ve modülerlik açısından neyi ifade etmektedir?
+2) Teknik Borç ve Bakım Yapılabilirlik: Understandability (Anlaşılabilirlik) skorunun sürekli negatif yönde büyümesi projenin sürdürülebilirliğini nasıl etkiler?
+3) Refactoring Stratejisi: Nesne yönelimli tasarım ilkelerini (SOLID) korumak adına özellikle v2.15 sonrasında hangi sınıflara veya paket yapılarına ne tür mimari müdahaleler (Extract Class, Facade Pattern vb.) yapılmalıdır?
